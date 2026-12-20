@@ -211,12 +211,19 @@ Generated outputs are stored in the `results/` directory.
 
 This project uses AIUPred v1.0 (Publication release) for protein disorder prediction.
 
+AIUPred is not included in this repository. Users must obtain the software directly from its official source and follow the authors' distribution instructions.
+
+After obtaining it, place it in the following directory:
+
 ```text
 tools/aiupred/AIUPred-1.0/
 ```
-Official repository:
 
-https://github.com/doszilab/AIUPred
+Create the `tools/` directory and its subdirectories if they do not already exist.
+
+**Official repository:**
+
+[https://github.com/doszilab/AIUPred](https://github.com/doszilab/AIUPred)
 
 ---
 
